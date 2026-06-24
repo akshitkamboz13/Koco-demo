@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koco Cafe | Cafe, Restaurant & Party Lounge - Sonipat, Gurugram, Delhi</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Welcome to Koco Cafe. Experience premium food, vibrant lounge vibes, live DJ, BYOB lounge, and party spaces. Join us in Sonipat, Gurugram, and Delhi. Follow us on Instagram for a 10% discount!">
+    <!-- Google Fonts: Outfit (Body) & Playfair Display (Headings) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- STICKY HEADER & NAVBAR -->
+    <header class="main-header" id="main_header">
+        <div class="header-container">
+            <a href="#home" class="logo-area" id="logo_area">
+                <img src="assets/logo.png" alt="Koco Cafe Logo" class="cafe-logo" id="cafe_logo_img">
+                <span class="logo-text" id="logo_text">KOCO<span class="highlight">.</span></span>
+            </a>
+            
+            <nav class="navbar" id="navbar_menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" id="nav_link_home">Home</a></li>
+                    <li><a href="#locations" class="nav-link" id="nav_link_locations">Locations</a></li>
+                    <li><a href="#promo" class="nav-link" id="nav_link_promo">10% Off Deal</a></li>
+                    <li><a href="#menu" class="nav-link" id="nav_link_menu">Menu</a></li>
+                    <li><a href="#reviews" class="nav-link" id="nav_link_reviews">Vibe & Reviews</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn btn-outline promo-trigger" id="header_promo_btn">
+                    <i class="fa-brands fa-instagram"></i> Claim 10% Off
+                </button>
+                <a href="#reserve" class="btn btn-primary" id="header_reserve_btn">Book Table</a>
+                <button class="mobile-nav-toggle" id="mobile_menu_toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content-container">
+            <div class="hero-text-side">
+                <span class="hero-tagline" id="hero_tagline_text">
+                    <i class="fa-solid fa-eye-slash-etc">🧿</i> Taste meets Ambiance & Vibes
+                </span>
+                <h1 class="hero-title" id="hero_title_text">
+                    Indulge in Flavors.<br>Celebrate the <span class="gradient-text">Vibe.</span>
+                </h1>
+                <p class="hero-subtitle" id="hero_subtitle_text">
+                    Experience Sonipat's premium cafe lounge now scaling to Gurugram & Delhi. Complete with separate DJ dance floors, BYOB zones, free parking, and elite food quality built for celebrations.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#reserve" class="btn btn-primary btn-large" id="hero_reserve_cta">
+                        <i class="fa-solid fa-calendar-check"></i> Reserve a Table
+                    </a>
+                    <a href="#menu" class="btn btn-outline btn-large" id="hero_menu_cta">
+                        <i class="fa-solid fa-utensils"></i> Explore Menu
+                    </a>
+                </div>
+                
+                <!-- Quick Highlights Grid -->
+                <div class="hero-highlights" id="hero_highlights_grid">
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-music"></i>
+                        <span>Separate DJ & Dance Floor</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-beer-mug-empty"></i>
+                        <span>BYOB Area Available</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-square-parking"></i>
+                        <span>Ample Free Parking</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Hero Visual Frame (Floating Glassmorphism Card showcasing Koco Cafe signature details) -->
+            <div class="hero-visual-side" id="hero_visual_side">
+                <div class="visual-card">
+                    <div class="glow-effect"></div>
+                    <img src="assets/kebab.png" alt="Signature Kebab" class="visual-img" id="hero_visual_img">
+                    <div class="visual-card-badge">
+                        <span class="badge-title">Chef's Special</span>
+                        <span class="badge-desc">Spiced Shish Kebab</span>
+                    </div>
+                    <div class="visual-card-floating-info">
+                        <i class="fa-solid fa-star"></i>
+                        <span>4.2 Google Rating (203+ Reviews)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Wave Divider -->
+        <div class="wave-divider">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C26.9,8.75,57.05,18.3,88.43,26.85,150.78,43.81,218.49,65.8,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- MULTI-CITY SHOWCASE -->
+    <section class="locations-section" id="locations">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Expanding the Vibe</span>
+                <h2 class="section-title">Our Locations & Growth Plan</h2>
+                <p class="section-subtitle">
+                    Koco Cafe is scaling up. Explore our flagship Sonipat venue and check out our upcoming locations in Gurugram & Delhi. Select a city to view details or join launch list.
+                </p>
+            </div>
+            
+            <!-- City Selection Tabs -->
+            <div class="city-tabs" id="city_tabs_container">
+                <button class="city-tab-btn active" id="tab_sonipat" data-city="sonipat">
+                    <i class="fa-solid fa-location-dot"></i> Sonipat <span class="badge-status online">Live</span>
+                </button>
+                <button class="city-tab-btn" id="tab_gurugram" data-city="gurugram">
+                    <i class="fa-solid fa-city"></i> Gurugram <span class="badge-status upcoming">Q3 2026</span>
+                </button>
+                <button class="city-tab-btn" id="tab_delhi" data-city="delhi">
+                    <i class="fa-solid fa-tree-city"></i> Delhi <span class="badge-status upcoming">Q4 2026</span>
+                </button>
+            </div>
+            
+            <!-- Locations Details Area -->
+            <div class="city-details-panel" id="city_details_panel">
+                <!-- Dynamic Content injected via app.js -->
+                <div class="city-content-wrapper active" id="content_sonipat">
+                    <div class="city-info-grid">
+                        <div class="city-info-text">
+                            <h3>Koco Cafe Sonipat <span class="location-badge">Flagship</span></h3>
+                            <p class="city-description">
+                                Our iconic primary location on Murthal Road. Renowned for its energetic nightlife, beautiful cozy ambient spaces, delicious budget-friendly menus, and excellent hosting capacities.
+                            </p>
+                            
+                            <div class="info-list">
+                                <div class="info-item">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                    <div>
+                                        <strong>Address</strong>
+                                        <p>Near CNG Pump, Murthal Road, Vikas Nagar, Jeevan Vihar, Sonipat, Haryana 131001</p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fa-solid fa-clock"></i>
+                                    <div>
+                                        <strong>Timings</strong>
+                                        <p>Open Daily: 11:00 AM - 12:00 AM Midnight</p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fa-solid fa-phone-volume"></i>
+                                    <div>
+                                        <strong>Booking & Contact</strong>
+                                        <p>+91 82218 22242 / +91 82218 22243</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="city-action-row">
+                                <a href="#reserve" class="btn btn-primary" id="sonipat_book_btn">Reserve Sonipat Table</a>
+                                <a href="https://www.google.com/maps/place/Koco+cafe/@29.0154697,76.9738707,13z/data=!4m10!1m2!2m1!1sCafe+near+sonipat!3m6!1s0x390db1075f1ce647:0xa298d9d239b66d27!8m2!3d29.0154697!4d77.0500884!15sChFDYWZlIG5lYXIgc29uaXBhdFoTIhFjYWZlIG5lYXIgc29uaXBhdJIBBGNhZmXgAQA!16s%2Fg%2F11vcr8vtzs!5m1!1e2!18m1!1e1?entry=ttu" target="_blank" class="btn btn-outline" id="sonipat_maps_btn">
+                                    <i class="fa-solid fa-directions"></i> Get Directions
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="city-info-visual">
+                            <div class="glass-map-container">
+                                <!-- Embedded Mock Map visual -->
+                                <div class="mock-map">
+                                    <div class="map-overlay">
+                                        <div class="map-pin">🧿</div>
+                                        <div class="map-tooltip">
+                                            <strong>Koco Cafe</strong>
+                                            <span>Murthal Road, Sonipat</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- GURUGRAM CONTENT -->
+                <div class="city-content-wrapper" id="content_gurugram" style="display:none;">
+                    <div class="city-info-grid">
+                        <div class="city-info-text">
+                            <h3>Koco Cafe Gurugram <span class="location-badge premium">Expansion</span></h3>
+                            <p class="city-description">
+                                Bringing the signature Koco vibe to Cyber City. Featuring a high-end rooftop dining experience, custom craft mixology, an extensive lounge, and sound systems for corporate parties.
+                            </p>
+                            
+                            <div class="info-list">
+                                <div class="info-item">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                    <div>
+                                        <strong>Planned Location</strong>
+                                        <p>Sector 29, Gurugram, Haryana (Prime Club Lane)</p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fa-solid fa-bullhorn"></i>
+                                    <div>
+                                        <strong>Launch Target</strong>
+                                        <p>Q3 2026 - September Grand Opening</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="launch-signup-box" id="gurugram_signup_box">
+                                <h4>Join the Gurugram Launch Guestlist</h4>
+                                <p>Get invite-only VIP access to the launch night party and 20% off your first visit.</p>
+                                <form class="launch-form" id="form_gurugram_launch">
+                                    <input type="email" placeholder="Enter your email" required class="input-field" id="gurugram_launch_email">
+                                    <button type="submit" class="btn btn-primary" id="gurugram_launch_submit">Join Waitlist</button>
+                                </form>
+                                <div class="launch-success-msg" id="gurugram_launch_success" style="display:none;">
+                                    <i class="fa-solid fa-circle-check"></i> Awesome! You're on the list. We'll email your invite soon!
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="city-info-visual">
+                            <div class="expansion-mockup-card">
+                                <div class="concept-badge">Rooftop Concept</div>
+                                <div class="concept-title">Koco Gurugram Lounge</div>
+                                <div class="concept-overlay"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DELHI CONTENT -->
+                <div class="city-content-wrapper" id="content_delhi" style="display:none;">
+                    <div class="city-info-grid">
+                        <div class="city-info-text">
+                            <h3>Koco Cafe Delhi <span class="location-badge premium">Expansion</span></h3>
+                            <p class="city-description">
+                                Bringing vintage boho aesthetics and our gourmet kitchen to South Delhi. A cozy escape in the city for coffee curators, art lovers, and evening vibes.
+                            </p>
+                            
+                            <div class="info-list">
+                                <div class="info-item">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                    <div>
+                                        <strong>Planned Location</strong>
+                                        <p>Hauz Khas Village, New Delhi</p>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fa-solid fa-bullhorn"></i>
+                                    <div>
+                                        <strong>Launch Target</strong>
+                                        <p>Q4 2026 - December Launch</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="launch-signup-box" id="delhi_signup_box">
+                                <h4>Join the Delhi Launch Guestlist</h4>
+                                <p>Gain exclusive access to the pre-launch tasting event and preview the Delhi Menu.</p>
+                                <form class="launch-form" id="form_delhi_launch">
+                                    <input type="email" placeholder="Enter your email" required class="input-field" id="delhi_launch_email">
+                                    <button type="submit" class="btn btn-primary" id="delhi_launch_submit">Join Waitlist</button>
+                                </form>
+                                <div class="launch-success-msg" id="delhi_launch_success" style="display:none;">
+                                    <i class="fa-solid fa-circle-check"></i> Cheers! You've been registered for the Hauz Khas VIP launch.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="city-info-visual">
+                            <div class="expansion-mockup-card delhi-mock">
+                                <div class="concept-badge">Boho Cafe Concept</div>
+                                <div class="concept-title">Koco Delhi Garden</div>
+                                <div class="concept-overlay"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INSTAGRAM DISCOUNT SECTION -->
+    <section class="promo-section" id="promo">
+        <div class="promo-bg-glow"></div>
+        <div class="section-container promo-grid">
+            <div class="promo-content-side">
+                <span class="promo-badge"><i class="fa-solid fa-percent"></i> Instagram Exclusive Deal</span>
+                <h2 class="promo-title">Get a <span class="text-glow">10% Discount</span> On Every Order!</h2>
+                <p class="promo-intro">
+                    We love seeing your stories and support online! Claim your discount instantly by fulfilling these two quick conditions:
+                </p>
+                
+                <div class="condition-steps">
+                    <div class="step-card" id="step_card_1">
+                        <div class="step-number">1</div>
+                        <div class="step-details">
+                            <h5>Follow Koco Cafe on Instagram</h5>
+                            <p>Follow our account <a href="https://www.instagram.com/koco_.cafe/" target="_blank" class="insta-id">@koco_.cafe</a> to stay updated on parties and menus.</p>
+                            <a href="https://www.instagram.com/koco_.cafe/" target="_blank" class="btn-link"><i class="fa-brands fa-instagram"></i> Open Instagram</a>
+                        </div>
+                    </div>
+                    
+                    <div class="step-card" id="step_card_2">
+                        <div class="step-number">2</div>
+                        <div class="step-details">
+                            <h5>Post any story of Koco Cafe</h5>
+                            <p>Snap a photo of your food, our aesthetic neon lights, or you and your friends having fun, and post it to your stories tagging us.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="promo-action-wrapper">
+                    <button class="btn btn-gradient btn-large" id="claim_promo_btn">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Show Proof & Get Discount
+                    </button>
+                    <span class="promo-note">Enjoy your discount by showing these two steps to us on checkout! 🎉🎉</span>
+                </div>
+            </div>
+            
+            <div class="promo-visual-side">
+                <div class="phone-mockup">
+                    <div class="phone-header">
+                        <span class="phone-time">23:42</span>
+                        <div class="phone-camera"></div>
+                        <div class="phone-battery"><i class="fa-solid fa-battery-full"></i></div>
+                    </div>
+                    <div class="phone-screen">
+                        <div class="insta-profile-header">
+                            <div class="insta-avatar">🧿</div>
+                            <div class="insta-profile-meta">
+                                <strong>koco_.cafe</strong>
+                                <span>Koco Cafe 🧿 | Cafe & Restaurant</span>
+                            </div>
+                        </div>
+                        <div class="insta-stats">
+                            <div class="stat"><span class="stat-num">364</span><span>posts</span></div>
+                            <div class="stat"><span class="stat-num">452</span><span>followers</span></div>
+                            <div class="stat"><span class="stat-num">11</span><span>following</span></div>
+                        </div>
+                        <div class="insta-bio">
+                            <p><strong>We Serve Only Taste</strong><br>with Vibes, Ambience and Food.<br>📞 For Booking: 8221822242<br>📍 Near CNG pump, Murthal Road, Sonipat</p>
+                        </div>
+                        <div class="insta-grid">
+                            <div class="insta-grid-item" style="background-image: url('assets/kebab.png')"></div>
+                            <div class="insta-grid-item" style="background-image: url('assets/fried_rice.png')"></div>
+                            <div class="insta-grid-item" style="background-image: url('assets/fried_chicken.png')"></div>
+                        </div>
+                        <div class="phone-promo-overlay">
+                            <div class="overlay-card">
+                                <i class="fa-solid fa-certificate"></i>
+                                <span>10% OFF APPLIED</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIGITAL MENU SECTION -->
+    <section class="menu-section" id="menu">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Taste with Vibes</span>
+                <h2 class="section-title">Explore Our Gourmet Menu</h2>
+                <p class="section-subtitle">
+                    A curated selection of signature dishes, crafted with the finest ingredients. Authentic kebab tastes, golden wok-fired rice, and amazing starters. Under-budget party options available.
+                </p>
+            </div>
+            
+            <!-- Menu Category Filter -->
+            <div class="menu-filters" id="menu_filters_bar">
+                <button class="filter-btn active" data-filter="all" id="filter_all">All Items</button>
+                <button class="filter-btn" data-filter="starters" id="filter_starters">Snacks & Starters</button>
+                <button class="filter-btn" data-filter="mains" id="filter_mains">Main Course</button>
+                <button class="filter-btn" data-filter="breads" id="filter_breads">Assorted Breads</button>
+                <button class="filter-btn" data-filter="drinks-dessert" id="filter_drinks">Desserts & Drinks</button>
+            </div>
+            
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menu_grid_items">
+                <!-- Item 1 (From Instagram post) -->
+                <div class="menu-card" data-category="starters">
+                    <div class="menu-card-img-wrapper">
+                        <img src="assets/kebab.png" alt="Spiced Shish Kebab" class="menu-card-img">
+                        <span class="menu-card-category"><i class="fa-solid fa-pepper-hot text-danger"></i> Spicy</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h4 class="menu-item-title">Spiced Shish Kebab</h4>
+                            <span class="menu-item-price">₹320</span>
+                        </div>
+                        <p class="menu-item-desc">Juicy, tender, and packed with aromatic spices, chargrilled to perfection and served with house mint chutney & pickled red onions.</p>
+                        <div class="menu-card-footer">
+                            <span class="item-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                            <span class="insta-featured-badge"><i class="fa-brands fa-instagram"></i> Instagram Fav</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 (From Instagram post) -->
+                <div class="menu-card" data-category="mains">
+                    <div class="menu-card-img-wrapper">
+                        <img src="assets/fried_rice.png" alt="Golden Wok Fried Rice" class="menu-card-img">
+                        <span class="menu-card-category"><i class="fa-solid fa-leaf text-success"></i> Veg</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h4 class="menu-item-title">Golden Wok Fried Rice</h4>
+                            <span class="menu-item-price">₹240</span>
+                        </div>
+                        <p class="menu-item-desc">Golden grains of happiness done right! Wok-fried rice tossed with fresh garden greens, garlic, and special house seasoning sauces.</p>
+                        <div class="menu-card-footer">
+                            <span class="item-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+                            <span class="insta-featured-badge"><i class="fa-brands fa-instagram"></i> Instagram Fav</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 (From Instagram post) -->
+                <div class="menu-card" data-category="starters">
+                    <div class="menu-card-img-wrapper">
+                        <img src="assets/fried_chicken.png" alt="Crispy Chicken & Fries Symphony" class="menu-card-img">
+                        <span class="menu-card-category"><i class="fa-solid fa-drumstick-bite text-warning"></i> Crispy</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h4 class="menu-item-title">Crispy Chicken & Fries</h4>
+                            <span class="menu-item-price">₹360</span>
+                        </div>
+                        <p class="menu-item-desc">Indulge in a symphony of flavors – succulent, crispy chicken breast tenders served alongside golden salted French fries and rich garlic dip.</p>
+                        <div class="menu-card-footer">
+                            <span class="item-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                            <span class="insta-featured-badge"><i class="fa-brands fa-instagram"></i> Instagram Fav</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 (Regular Main Course) -->
+                <div class="menu-card" data-category="mains">
+                    <div class="menu-card-img-wrapper">
+                        <!-- Generative or CSS style default card -->
+                        <div class="menu-card-img-fallback"><i class="fa-solid fa-bowl-food"></i></div>
+                        <span class="menu-card-category"><i class="fa-solid fa-leaf text-success"></i> Veg</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h4 class="menu-item-title">Paneer Tikka Butter Masala</h4>
+                            <span class="menu-item-price">₹380</span>
+                        </div>
+                        <p class="menu-item-desc">Tandoor-roasted paneer cubes simmered in a rich, buttery tomato gravy infused with fenugreek leaves and cream.</p>
+                        <div class="menu-card-footer">
+                            <span class="item-rating"><i class="fa-solid fa-star"></i> 4.6</span>
+                            <span class="veg-badge">Popular</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 (Assorted Bread) -->
+                <div class="menu-card" data-category="breads">
+                    <div class="menu-card-img-wrapper">
+                        <div class="menu-card-img-fallback"><i class="fa-solid fa-bread-slice"></i></div>
+                        <span class="menu-card-category">Tandoor</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h4 class="menu-item-title">Butter Garlic Naan</h4>
+                            <span class="menu-item-price">₹80</span>
+                        </div>
+                        <p class="menu-item-desc">Traditional leavened flatbread brushed with butter and minced fresh garlic, baked fresh in clay tandoor.</p>
+                        <div class="menu-card-footer">
+                            <span class="item-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                            <span class="veg-badge">Hot Seller</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 (Desserts/Drinks) -->
+                <div class="menu-card" data-category="drinks-dessert">
+                    <div class="menu-card-img-wrapper">
+                        <div class="menu-card-img-fallback"><i class="fa-solid fa-mug-hot"></i></div>
+                        <span class="menu-card-category">Beverage</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h4 class="menu-item-title">Koco Special Cold Coffee</h4>
+                            <span class="menu-item-price">₹180</span>
+                        </div>
+                        <p class="menu-item-desc">Rich double shot espresso blended with chilled milk, premium vanilla cream, chocolate syrup and topped with chocolate curls.</p>
+                        <div class="menu-card-footer">
+                            <span class="item-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                            <span class="veg-badge">Sweet Deal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7 (Dessert) -->
+                <div class="menu-card" data-category="drinks-dessert">
+                    <div class="menu-card-img-wrapper">
+                        <div class="menu-card-img-fallback"><i class="fa-solid fa-ice-cream"></i></div>
+                        <span class="menu-card-category">Dessert</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h4 class="menu-item-title">Nutella Waffle & Ice Cream</h4>
+                            <span class="menu-item-price">₹220</span>
+                        </div>
+                        <p class="menu-item-desc">Warm, crispy waffle loaded with Nutella spread, served with a scoop of premium vanilla bean ice cream.</p>
+                        <div class="menu-card-footer">
+                            <span class="item-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+                            <span class="veg-badge">Delectable</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS & REVIEWS SECTION -->
+    <section class="reviews-section" id="reviews">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">What Our Guests Say</span>
+                <h2 class="section-title">Highly Recommended Experience</h2>
+                <p class="section-subtitle">
+                    Don't just take our word for it. Here are real reviews from our Google Maps listing and regular local guides in Sonipat.
+                </p>
+            </div>
+            
+            <div class="reviews-grid">
+                <!-- Review 1: Anurag Bahadur -->
+                <div class="review-card">
+                    <div class="review-card-header">
+                        <div class="reviewer-meta">
+                            <div class="reviewer-avatar">AB</div>
+                            <div>
+                                <h5 class="reviewer-name">Anurag Bahadur</h5>
+                                <span class="reviewer-status">Local Guide • 39 reviews</span>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                    </div>
+                    <div class="review-body">
+                        <p class="review-title">"Exceeded expectations in almost every way!"</p>
+                        <p class="review-text">
+                            The ambiance at Koco Cafe is truly delightful, making it an ideal spot for families and children. Cozy, laid-back vibe... The food is delicious and offers incredible value for money. The staff are courteous, well-mannered and go out of their way. The BYOB policy is fantastic, there is a lively DJ, and ample free parking right beside the restaurant!
+                        </p>
+                    </div>
+                    <div class="review-footer">
+                        <span class="review-tag-item"><i class="fa-solid fa-circle"></i> Dine In</span>
+                        <span class="review-date">1 year ago</span>
+                    </div>
+                </div>
+
+                <!-- Review 2: Dilip Pandit -->
+                <div class="review-card">
+                    <div class="review-card-header">
+                        <div class="reviewer-meta">
+                            <div class="reviewer-avatar">DP</div>
+                            <div>
+                                <h5 class="reviewer-name">Dilip Pandit</h5>
+                                <span class="reviewer-status">Local Guide • 33 reviews</span>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-body">
+                        <p class="review-title">"Best in Kundli Sonipat for Party & Fun"</p>
+                        <p class="review-text">
+                            Visited Many Times... Best in Kundli Sonepat for Party and Fun, Food Quality is good with under budget. Separate space for DJ and Dance. Recommend to anyone hosting celebrations or birthday parties.
+                        </p>
+                    </div>
+                    <div class="review-footer">
+                        <span class="review-tag-item"><i class="fa-solid fa-circle"></i> Party Hub</span>
+                        <span class="review-date">8 months ago</span>
+                    </div>
+                </div>
+
+                <!-- Review 3: Simulated customer -->
+                <div class="review-card">
+                    <div class="review-card-header">
+                        <div class="reviewer-meta">
+                            <div class="reviewer-avatar">RS</div>
+                            <div>
+                                <h5 class="reviewer-name">Rohan Sharma</h5>
+                                <span class="reviewer-status">Verified Customer</span>
+                            </div>
+                        </div>
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-body">
+                        <p class="review-title">"Perfect vibes and spicy kebab!"</p>
+                        <p class="review-text">
+                            The Shish Kebabs are incredibly juicy and taste exactly as advertised on their Instagram page. Me and my friends claimed the 10% discount by showing our follow and story tag. The staff immediately approved it. Highly recommend their food and hospitality!
+                        </p>
+                    </div>
+                    <div class="review-footer">
+                        <span class="review-tag-item"><i class="fa-solid fa-circle"></i> Instagram Promo User</span>
+                        <span class="review-date">2 weeks ago</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TABLE RESERVATION SECTION -->
+    <section class="booking-section" id="reserve">
+        <div class="section-container booking-wrapper">
+            <div class="booking-content-side">
+                <span class="section-tag">Instant Booking</span>
+                <h2>Book Your Vibe Zone</h2>
+                <p>
+                    Planning a party, a casual hangout, or a date night? Book your spot in advance. Sonipat bookings are confirmed instantly. Gurugram & Delhi bookings will place you on the VIP launch list!
+                </p>
+                
+                <div class="booking-features">
+                    <div class="b-feat">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                        <div>
+                            <h5>Party Lounge Space</h5>
+                            <p>Accommodate groups of over 15 people in our designated party zone.</p>
+                        </div>
+                    </div>
+                    <div class="b-feat">
+                        <i class="fa-solid fa-compact-disc"></i>
+                        <div>
+                            <h5>DJ Request</h5>
+                            <p>Want to dance? Let us know if you want tables near the DJ and dance floor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reservation Form Card -->
+            <div class="booking-form-card" id="booking_form_card">
+                <form id="table_reservation_form">
+                    <div class="form-group">
+                        <label for="booking_city">Select City</label>
+                        <select id="booking_city" class="form-control" required>
+                            <option value="sonipat">Sonipat (Flagship - Live)</option>
+                            <option value="gurugram">Gurugram (Coming Q3 2026)</option>
+                            <option value="delhi">Delhi (Coming Q4 2026)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking_name">Your Name</label>
+                            <input type="text" id="booking_name" class="form-control" required placeholder="E.g. John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="booking_phone">Phone Number</label>
+                            <input type="tel" id="booking_phone" class="form-control" required placeholder="E.g. 8221822242">
+                        </div>
+                    </div>
+
+                    <div class="form-row" id="booking_time_row">
+                        <div class="form-group">
+                            <label for="booking_date">Choose Date</label>
+                            <input type="date" id="booking_date" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking_time">Choose Time</label>
+                            <input type="time" id="booking_time" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking_guests">No. of Guests</label>
+                            <select id="booking_guests" class="form-control">
+                                <option value="1">1 Person</option>
+                                <option value="2" selected>2 People</option>
+                                <option value="4">4 People</option>
+                                <option value="6">6 People</option>
+                                <option value="10">10+ People</option>
+                                <option value="15">15+ Party Zone</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking_zone">Vibe Preference</label>
+                            <select id="booking_zone" class="form-control">
+                                <option value="standard">Standard Lounge</option>
+                                <option value="dj">Near DJ & Dance Zone</option>
+                                <option value="byob">BYOB Zone (Sonipat only)</option>
+                                <option value="private">Private Group Space (15+)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block" id="booking_submit_btn">Confirm Table Reservation</button>
+                </form>
+
+                <!-- Booking Success State -->
+                <div class="booking-success-state" id="booking_success_state" style="display: none;">
+                    <div class="success-icon">🎉</div>
+                    <h3>Reservation Confirmed!</h3>
+                    <p>Your table booking request was processed successfully. A confirmation ticket has been generated below:</p>
+                    
+                    <div class="ticket-box">
+                        <div class="ticket-header">
+                            <span>KOCO CAFE RESERVATION</span>
+                            <span class="ticket-id" id="ticket_id_val">#K-89381</span>
+                        </div>
+                        <div class="ticket-body">
+                            <div class="ticket-field"><strong>Name:</strong> <span id="ticket_name">John Doe</span></div>
+                            <div class="ticket-field"><strong>Location:</strong> <span id="ticket_city">Sonipat</span></div>
+                            <div class="ticket-field"><strong>Date/Time:</strong> <span id="ticket_datetime">June 26, 8:00 PM</span></div>
+                            <div class="ticket-field"><strong>Guests:</strong> <span id="ticket_guests">2 People</span></div>
+                            <div class="ticket-field"><strong>Vibe Area:</strong> <span id="ticket_zone">DJ & Dance Zone</span></div>
+                        </div>
+                        <div class="ticket-footer">
+                            <p>Show this screen at the counter. Welcome to the vibe!</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline btn-block" id="new_booking_btn">Book Another Table</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEVELOPER PITCH CTA BANNER -->
+    <section class="pitch-cta-section" id="pitch_cta">
+        <div class="section-container pitch-cta-box">
+            <div class="pitch-tag"><i class="fa-solid fa-rocket"></i> Freelancer Demo Pitch</div>
+            <h3 class="pitch-title">Ready to take Koco Cafe's online presence to the next level?</h3>
+            <p class="pitch-desc">
+                This is a high-fidelity interactive demo built by **Akshit** to show how a custom site can drive local traffic, automate table reservations, handle multi-city scaling, and supercharge social media promotions like the 10% Instagram Discount. Let's build your restaurant's digital growth machine!
+            </p>
+            <div class="pitch-cta-actions">
+                <a href="tel:8221822242" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Contact Developer</a>
+                <a href="mailto:siakshit@gmail.com" class="btn btn-outline"><i class="fa-solid fa-envelope"></i> Send an Email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer" id="main_footer">
+        <div class="section-container footer-grid">
+            <div class="footer-about">
+                <h4 class="footer-logo">KOCO<span class="highlight">.</span></h4>
+                <p class="footer-bio">Serving taste with vibes, ambiance, and food. Visit us for unmatched party spaces, cozy hangouts, and stellar dishes.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/koco_.cafe/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.google.com/maps/place/Koco+cafe/@29.0154697,76.9738707,13z/data=!4m10!1m2!2m1!1sCafe+near+sonipat!3m6!1s0x390db1075f1ce647:0xa298d9d239b66d27!8m2!3d29.0154697!4d77.0500884" target="_blank" aria-label="Google Maps"><i class="fa-solid fa-map-location-dot"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h5>Quick Links</h5>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#locations">Locations</a></li>
+                    <li><a href="#promo">Instagram Promotion</a></li>
+                    <li><a href="#menu">Gourmet Menu</a></li>
+                    <li><a href="#reserve">Table Reservation</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h5>Contact Info</h5>
+                <p><i class="fa-solid fa-phone"></i> +91 82218 22242</p>
+                <p><i class="fa-solid fa-envelope"></i> booking@kococafe.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Murthal Rd, near CNG pump, Vikas Nagar, Sonipat, Haryana 131001</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Koco Cafe. Demo Pitch website developed by Akshit. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- INSTAGRAM CLAIM MODAL -->
+    <div class="modal-backdrop" id="promo_modal_backdrop" style="display:none;">
+        <div class="modal-container">
+            <button class="modal-close" id="modal_close_btn"><i class="fa-solid fa-xmark"></i></button>
+            
+            <!-- Step 1: Verification Form -->
+            <div class="modal-step active" id="modal_step_1">
+                <h3 class="modal-title">Verify Instagram Action</h3>
+                <p class="modal-subtitle">Claim your 10% discount code by verifying your Instagram follow and story tag.</p>
+                
+                <div class="modal-form">
+                    <div class="modal-field">
+                        <label for="insta_handle_input">Your Instagram Username</label>
+                        <div class="input-with-icon">
+                            <span class="input-icon-prefix">@</span>
+                            <input type="text" id="insta_handle_input" placeholder="e.g. yourhandle" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="check_follow_koco">
+                            <span class="checkmark"></span>
+                            I am following <strong class="text-indigo">@koco_.cafe</strong> on Instagram
+                        </label>
+                        
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="check_story_koco">
+                            <span class="checkmark"></span>
+                            I have posted a story tagging <strong class="text-indigo">@koco_.cafe</strong>
+                        </label>
+                    </div>
+
+                    <div class="simulated-upload">
+                        <label class="upload-label">
+                            <i class="fa-solid fa-image"></i> Upload Story Screenshot (Optional)
+                            <input type="file" id="story_screenshot_upload" style="display:none;" accept="image/*">
+                        </label>
+                        <span class="upload-filename" id="upload_filename_text">No file chosen</span>
+                    </div>
+
+                    <button class="btn btn-primary btn-block" id="modal_verify_action_btn">Verify & Generate Discount</button>
+                    <p class="verification-error" id="verification_error_msg" style="display:none;"></p>
+                </div>
+            </div>
+
+            <!-- Step 2: Verification Success & Coupon Code -->
+            <div class="modal-step" id="modal_step_2" style="display:none;">
+                <div class="success-banner">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <h3>Verification Successful!</h3>
+                    <p>Welcome to the family. Enjoy your discount!</p>
+                </div>
+
+                <div class="coupon-box">
+                    <div class="coupon-header">YOUR 10% DISCOUNT TICKET</div>
+                    <div class="coupon-body">
+                        <span class="coupon-code" id="coupon_code_text">KOCO10</span>
+                        <div class="qr-code-placeholder">
+                            <!-- SVG QR code mock -->
+                            <svg width="120" height="120" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 0h7v7H0V0zm1 1v5h5V1H1zm1 1h3v3H2V2zm6-2h1v1H8V0zm0 2h2v1H8V2zm1-1h1v1H9V1zm-2 2h1v1H7V3zm1 1h1v1H8V4zm-1 2h2v1H7V6zm3-6h7v7h-7V0zm1 1v5h5V1h-5zm1 1h3v3h-3V2zm6-2h1v1h-1V0zm1 2h2v1h-2V2zm-2 1h1v1h-1V3zm2 1h1v1h-1V4zm-2 2h3v1h-3V6zm-9 3h1v2H8V9zm1 3h1v1H9v-1zm-2-2h1v1H7v-1zm2 3h1v1H9v-1zm-2 1h2v1H7v-1zm6-6h1v1h-1V8zm2 0h1v1h-1V8zm-1 1h1v1h-1V9zm2 1h1v2h-1v-2zm-2 2h1v1h-1v-1zm2 1h1v1h-1v-1zm-4-1h1v1h-1v-1zm-1 1h1v1h-1v-1zm6 1h2v1h-2v-1zm-14 3h7v7H0v-7zm1 1v5h5v-5H1zm1 1h3v3H2v-3zm6-2h1v1H8v-1zm1 1h1v1H9v-1zm2-1h1v1h-1v-1zm2 0h1v1h-1v-1zm-1 1h1v1h-1v-1zm2 1h1v1h-1v-1zm-3 2h2v1h-2v-1zm3 1h2v1h-2v-1zm2-5h1v1h-1v-1zm1 1h1v1h-1v-1zm-1 2h2v1h-2v-1zm2 1h1v1h-1v-1z" fill="#5f53c8"/>
+                            </svg>
+                        </div>
+                        <span class="coupon-user" id="coupon_user_handle">@guest</span>
+                    </div>
+                    <div class="coupon-footer">
+                        <p>Valid at Sonipat counter. Present this ticket screen with active Instagram story proof to redeem.</p>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary btn-block" id="modal_close_finish_btn">Got it, Thanks!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
